@@ -1,0 +1,30 @@
+us_term,us_abbreviation,uk_term,uk_abbreviation,german_term,german_abbreviation,german_variants
+chain,ch,chain,ch,Luftmasche,Lm,LM; Lfm; Lftm
+slip stitch,sl st,slip stitch,ss,Kettmasche,Km,KM; Ktm; Kettm
+single crochet,sc,double crochet,dc,feste Masche,fM,fe M; FM
+half double crochet,hdc,half treble crochet,htr,halbes Stäbchen,hStb,
+double crochet,dc,treble crochet,tr,Stäbchen,Stb,
+treble crochet,tr,double treble crochet,dtr,Doppelstäbchen,DStb,dStb; Dstb
+double treble crochet,dtr,triple treble crochet,trtr,Dreifachstäbchen,3fach-Stb,3fStb; dreif Stb; 3er-Stb
+increase,inc,increase,inc,Zunahme,Zun,zun; verd (verdoppeln)
+decrease,dec,decrease,dec,Abnahme,Abn,abn
+single crochet 2 together,sc2tog,double crochet 2 together,dc2tog,2 feste Maschen zusammen abmaschen,zus. abm.,zsm. abm.
+double crochet 2 together,dc2tog,treble crochet 2 together,tr2tog,2 Stäbchen zusammen abmaschen,zus. abm.,zsm. abm.
+magic ring,MR,magic ring,MR,Fadenring,FR,MR (Magic Ring)
+round,rnd,round,rnd,Runde,Rd,
+row,,row,,Reihe,R,Rh
+stitch,st,stitch,st,Masche,M,
+repeat,rep,repeat,rep,wiederholen,wdh.,wdh
+chain space,ch-sp,chain space,ch-sp,Luftmaschenbogen,Lm-Bogen,Lm-Bg; Bg
+turning chain,tch,turning chain,tch,Wendeluftmasche,Wlm,W-LM; Wende-Lm
+front loop only,FLO,front loop only,FLO,nur vorderes Maschenglied,vMg,vMG; Vmg
+back loop only,BLO,back loop only,BLO,nur hinteres Maschenglied,hMg,hMG; Hmg
+front post double crochet,FPdc,front post treble crochet,FPtr,Reliefstäbchen von vorne,vRStb,RStbv
+back post double crochet,BPdc,back post treble crochet,BPtr,Reliefstäbchen von hinten,hRStb,RStbh
+skip,sk,miss,,überspringen / auslassen,übersp. / ausl,überspr
+yarn over,yo,yarn over hook / yarn round hook,yoh / yrh,Umschlag,U,
+bobble,bo,bobble,,Noppe,N,Nop
+picot,p,picot,p,Pikot (auch: Picot),Pic,P
+right side,RS,right side,RS,Vorderseite,VS,RS (rechte Seite)
+wrong side,WS,wrong side,WS,Rückseite,RS,LS (linke Seite)
+gauge,,tension,,Maschenprobe,,
